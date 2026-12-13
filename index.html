@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Lines Studio</title>
+<style>
+  :root{--ink:#1f2a37;--muted:#5b6775;--line:#e3e6ea;--accent:#2f6f6a;--bg:#fbfaf7}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+  header{padding-top:32px}
+  .brand{font-weight:700;font-size:1.1rem;color:var(--accent);text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;margin:24px 0 8px}
+  h2{font-size:1.25rem;margin-top:32px}
+  .muted{color:var(--muted)}
+  code{background:#eef1f3;padding:1px 5px;border-radius:4px;font-size:.92em;word-break:break-all}
+  .box{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff;margin:18px 0}
+  button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+  footer{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;padding-bottom:32px;font-size:.95rem}
+  footer a,main a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./">Little Lines Studio</a></header>
+<main>
+  <h1>Little Lines Studio</h1>
+  <p class="muted">Printable coloring books for kids, sold on Gumroad.</p>
+
+  <h2>About</h2>
+  <p>Little Lines Studio makes printable coloring pages and coloring books for children, with short educational
+  videos that share simple ideas for using coloring pages as learning activities, such as color hunts,
+  counting and storytelling.</p>
+
+  <h2>Draft Uploader for TikTok</h2>
+  <p>Little Lines Studio also runs a small uploader tool called <strong>Draft Uploader</strong>. It sends videos
+  made by Little Lines Studio to the Little Lines Studio TikTok account as <strong>drafts</strong>, using TikTok's
+  official Content Posting API ("upload to inbox").</p>
+  <div class="box">
+    <strong>How it works</strong>
+    <ol>
+      <li>The account owner connects the Little Lines Studio TikTok account once through TikTok's Login Kit
+          authorization page and grants the <code>video.upload</code> permission.</li>
+      <li>The tool uploads a finished video file to TikTok. TikTok places it in the account's inbox as a draft.</li>
+      <li>The owner opens the TikTok app, taps the inbox notification, reviews the video, adds a caption,
+          hashtags and music, and decides whether to post it.</li>
+    </ol>
+  </div>
+  <p>The tool never publishes anything by itself. Nothing appears on the TikTok profile until the owner posts it
+  manually in the TikTok app. It only handles videos created by Little Lines Studio and only the owner's own
+  TikTok account. It does not read, download or change any other TikTok content.</p>
+
+  <h2>Data</h2>
+  <p>The tool stores the TikTok access and refresh tokens only on the owner's own computer, in a private file.
+  No data is shared with anyone else. See the <a href="privacy.html">Privacy Policy</a> and
+  <a href="terms.html">Terms of Service</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="https://littlelinesstudio.gumroad.com">contact Little Lines Studio via the Gumroad store</a>.</p>
+</main>
+<footer>
+  <a href="./">Home</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a><br>
+  <span class="muted">Little Lines Studio &middot; printable coloring books for kids &middot; <a href="https://littlelinesstudio.gumroad.com">Gumroad store</a></span>
+</footer>
+</body>
+</html>
